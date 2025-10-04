@@ -1,0 +1,40 @@
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Introduction to Arrays and call stack</title>
+</head>
+
+<body>
+    <h1>JavaScript Arrays</h1>
+    <p id="demo"></p>
+    <p id="demo2"></p>
+    <script>
+        // Create an array with some elements
+        var books = ["The Great Gatsby", "1984", "To Kill a Mockingbird"];
+        document.write(books);
+        document.write("<br>" + books[2]);
+        var fruits = ["Apple", "Banana", "Cherry", "Date", "Elderberry", "Fig", "Grape"];
+        document.getElementById("demo2").innerHTML = fruits.join("/");
+        document.write("<br>" + fruits);
+        document.getElementById("demo").innerHTML = fruits.pop();
+        document.write("<br>" + fruits);
+        document.getElementById("demo").innerHTML = fruits.pop();
+        document.write("<br>" + fruits);
+
+        function add(a, b) {
+            return a + b;
+        }
+        function avg(a, b) {
+            return add(a, b) / 2;
+        }
+        let result = avg(10, 20);
+        document.write("<br> Average is: " + result);
+
+    </script>
+
+
+
+</body>
+</html>
